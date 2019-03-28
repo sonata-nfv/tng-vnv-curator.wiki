@@ -1,4 +1,4 @@
-```
+```json
 {
   "descriptor_schema":"https://raw.githubusercontent.com/sonata-nfv/tng-schema/master/test-descriptor/testdescriptor-schema.yml",
   "vendor":"eu.5gtango.atos",
@@ -41,10 +41,9 @@
                 },
                 {
                   "key":"CMS",
-                  "value":"$(default-vnf0/endpoints/id:output/address)"
+                  "value":"172.20.35.137"
                 }
-              ],
-              "value":"172.20.35.107"
+              ]
             },
             {
               "id":"cpe",
@@ -54,7 +53,7 @@
               "parameters":[
                 {
                   "key":"AGGREGATOR",
-                  "value":"$(default-vnf0/endpoints/id:mgmt/address)"
+                  "value":"172.20.35.74"
                 },
                 {
                   "key":"APP",
@@ -64,8 +63,7 @@
                   "key":"STREAM",
                   "value":"test"
                 }
-              ],
-              "value":"172.20.35.137"
+              ]
             },
             {
               "id":"cce",
@@ -75,7 +73,7 @@
               "parameters":[
                 {
                   "key":"STREAMMING_ENGINE",
-                  "value":"$(default-vnf0/endpoints/id:input/address)"
+                  "value":"172.20.35.107"
                 },
                 {
                   "key":"STREAM",

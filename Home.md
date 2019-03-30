@@ -8,4 +8,4 @@ This documentation is spread over the following pages:
 * Component architecture
 * Design documentation
 * Usage documentation
-* Other features.
+* Other features

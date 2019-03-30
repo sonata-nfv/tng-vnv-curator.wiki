@@ -5,7 +5,7 @@ In this wiki we document the 5GTANGO Verification and Validation Curator compone
 
 This documentation is spread over the following pages:
 
-* Component architecture
-* Design documentation
-* Usage documentation
-* Other features
+* [Component architecture](https://github.com/sonata-nfv/tng-vnv-curator/wiki/Component-architecture)
+* [Design documentation](https://github.com/sonata-nfv/tng-vnv-curator/wiki/Design-documentation)
+* [Usage documentation](https://github.com/sonata-nfv/tng-vnv-curator/wiki/Usage-documentation)
+* [Other features](https://github.com/sonata-nfv/tng-vnv-curator/wiki/Other-features)

@@ -5,7 +5,7 @@ In this wiki we document the 5GTANGO Verification and Validation Curator compone
 
 This documentation is spread over the following pages:
 
-* Component architecture;
-* Design documentation;
-* Usage documentation;
+* Component architecture
+* Design documentation
+* Usage documentation
 * Other features.
